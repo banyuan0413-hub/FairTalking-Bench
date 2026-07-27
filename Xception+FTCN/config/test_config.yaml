@@ -1,0 +1,72 @@
+mode: test
+lmdb: False
+compression: c23
+# rgb_dir: './datasets/'
+# rgb_dir: './datasets/'
+rgb_dir: './datasets/'
+lmdb_dir:  './datasets/lmdb'
+dataset_json_folder: './preprocessing/dataset_json'
+label_dict:
+  # DFD
+  DFD_fake: 1
+  DFD_real: 0
+  # FF++ + FaceShifter(FF-real+FF-FH)
+  FF-SH: 1
+  FF-F2F: 1
+  FF-DF: 1
+  FF-FS: 1
+  FF-NT: 1
+  FF-FH: 1
+  FF-real: 0
+  # CelebDF
+  CelebDFv1_real: 0
+  CelebDFv1_fake: 1
+  CelebDFv2_real: 0
+  CelebDFv2_fake: 1
+  # DFDCP
+  DFDCP_Real: 0
+  DFDCP_FakeA: 1
+  DFDCP_FakeB: 1
+  # DFDC
+  DFDC_Fake: 1
+  DFDC_Real: 0
+  # DeeperForensics-1.0
+  DF_fake: 1
+  DF_real: 0
+  # UADFV
+  UADFV_Fake: 1
+  UADFV_Real: 0
+  # Roop
+  roop_Real: 0
+  roop_Fake: 1
+  #Ditto
+  # FakeDitto: 1
+  # RealDitto: 0
+  # 'HDTF_pairs'
+  #DeepDiffusion
+  Joyvasa: 1
+  Ditto: 1
+  EDTalk: 1
+  Hallo: 1
+  Float: 1
+  SadTalk: 1
+  Sonic: 1
+  AniPortrait: 1
+  Real: 0
+  #Asian
+  Asian_Real: 0
+  Asian_Fake: 1
+  # review (all fake)
+  Joyvasa_xi_animations: 1
+  Joyvasa_ch_animations: 1
+  hallo_review-xi: 1
+  hallo_review-ch: 1
+  Ditto_xi: 1
+  Ditto_ch: 1
+  EDTalk_xi: 1
+  EDTalk_ch: 1
+  SadTalker_xi: 1
+  SadTalker_ch: 1
+  Float_xi: 1
+  Float_ch: 1
+  
