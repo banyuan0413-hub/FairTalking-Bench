@@ -1,5 +1,5 @@
 # FairTalking-Bench
-<<<<<<< HEAD
+
 official implement of FairTalking-Bench for NeurIPS 2026
 =======
 
@@ -141,4 +141,3 @@ Utility scripts for split generation are under `datasets/` and the repository ro
 ## License & Anonymity
 
 All author-identifying information has been anonymized for double-blind review. Please cite the corresponding original detector papers if you use these implementations.
->>>>>>> 32580fa (重构目录结构，更新训练及测试代码)
