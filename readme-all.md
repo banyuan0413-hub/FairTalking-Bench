@@ -139,5 +139,4 @@ Utility scripts for split generation are under `datasets/` and the repository ro
 ---
 
 ## License & Anonymity
-
-All author-identifying information has been anonymized for double-blind review. Please cite the corresponding original detector papers if you use these implementations.
+The training, and testing code of each detector is adapted from the corresponding original authors' implementations. Please follow the license terms of each original project when using or redistributing this code.
